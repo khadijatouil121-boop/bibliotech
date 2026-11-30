@@ -1,0 +1,321 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "titre": "La Boîte à merveilles",
+      "auteur": "Ahmed Sefrioui",
+      "categorie": "Roman",
+      "annee": 1954,
+      "isbn": "TEST-0001",
+      "disponible": false,
+      "couverture": ""
+    },
+    {
+      "id": "2",
+      "titre": "Le Pain nu",
+      "auteur": "Mohamed Choukri",
+      "categorie": "Autobiographie",
+      "annee": 1973,
+      "isbn": "TEST-0002",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "3",
+      "titre": "Le Passé simple",
+      "auteur": "Driss Chraïbi",
+      "categorie": "Roman",
+      "annee": 1954,
+      "isbn": "TEST-0003",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "4",
+      "titre": "L'Enfant de sable",
+      "auteur": "Tahar Ben Jelloun",
+      "categorie": "Roman",
+      "annee": 1985,
+      "isbn": "TEST-0004",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "5",
+      "titre": "Les Misérables",
+      "auteur": "Victor Hugo",
+      "categorie": "Roman",
+      "annee": 1862,
+      "isbn": "TEST-0005",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "6",
+      "titre": "L'Étranger",
+      "auteur": "Albert Camus",
+      "categorie": "Roman",
+      "annee": 1942,
+      "isbn": "TEST-0006",
+      "disponible": false,
+      "couverture": ""
+    },
+    {
+      "id": "7",
+      "titre": "Le Petit Prince",
+      "auteur": "Antoine de Saint-Exupéry",
+      "categorie": "Conte",
+      "annee": 1943,
+      "isbn": "TEST-0007",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "8",
+      "titre": "Candide",
+      "auteur": "Voltaire",
+      "categorie": "Conte",
+      "annee": 1759,
+      "isbn": "TEST-0008",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "9",
+      "titre": "Antigone",
+      "auteur": "Jean Anouilh",
+      "categorie": "Théâtre",
+      "annee": 1944,
+      "isbn": "TEST-0009",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "10",
+      "titre": "Clean Code",
+      "auteur": "Robert C. Martin",
+      "categorie": "Informatique",
+      "annee": 2008,
+      "isbn": "TEST-0010",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "11",
+      "titre": "Eloquent JavaScript",
+      "auteur": "Marijn Haverbeke",
+      "categorie": "Informatique",
+      "annee": 2011,
+      "isbn": "TEST-0011",
+      "disponible": true,
+      "couverture": ""
+    },
+    {
+      "id": "12",
+      "titre": "The Pragmatic Programmer",
+      "auteur": "Andrew Hunt et David Thomas",
+      "categorie": "Informatique",
+      "annee": 1999,
+      "isbn": "TEST-0012",
+      "disponible": true,
+      "couverture": ""
+    }
+  ],
+  "members": [
+    {
+      "id": "1",
+      "nom": "Alaoui",
+      "prenom": "Salma",
+      "email": "salma.alaoui@example.com",
+      "telephone": "0600000001",
+      "dateInscription": "2026-09-01"
+    },
+    {
+      "id": "2",
+      "nom": "Bennani",
+      "prenom": "Youssef",
+      "email": "youssef.bennani@example.com",
+      "telephone": "0600000002",
+      "dateInscription": "2026-09-02"
+    },
+    {
+      "id": "3",
+      "nom": "El Idrissi",
+      "prenom": "Khadija",
+      "email": "khadija.elidrissi@example.com",
+      "telephone": "0600000003",
+      "dateInscription": "2026-09-03"
+    },
+    {
+      "id": "4",
+      "nom": "Amrani",
+      "prenom": "Mehdi",
+      "email": "mehdi.amrani@example.com",
+      "telephone": "0600000004",
+      "dateInscription": "2026-09-04"
+    },
+    {
+      "nom": "Tazi",
+      "prenom": "Imane",
+      "email": "imane.tazi@example.com",
+      "telephone": "0600000005",
+      "dateInscription": "2026-09-05",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "nom": "Berrada",
+      "prenom": "Omar",
+      "email": "omar.berrada@example.com",
+      "telephone": "0600000006",
+      "dateInscription": "2026-09-06"
+    },
+    {
+      "id": "7",
+      "nom": "Chraibi",
+      "prenom": "Nadia",
+      "email": "nadia.chraibi@example.com",
+      "telephone": "0600000007",
+      "dateInscription": "2026-09-07"
+    },
+    {
+      "id": "8",
+      "nom": "Fassi",
+      "prenom": "Hamza",
+      "email": "hamza.fassi@example.com",
+      "telephone": "0600000008",
+      "dateInscription": "2026-09-08"
+    },
+    {
+      "id": "9",
+      "nom": "Ouazzani",
+      "prenom": "Sara",
+      "email": "sara.ouazzani@example.com",
+      "telephone": "0600000009",
+      "dateInscription": "2026-09-09"
+    },
+    {
+      "id": "10",
+      "nom": "Lahlou",
+      "prenom": "Anas",
+      "email": "anas.lahlou@example.com",
+      "telephone": "0600000010",
+      "dateInscription": "2026-09-10"
+    }
+  ],
+  "loans": [
+    {
+      "id": "1",
+      "bookId": "1",
+      "memberId": "1",
+      "dateEmprunt": "2026-09-07",
+      "dateRetourPrevue": "2026-09-21",
+      "dateRetour": "2026-09-18"
+    },
+    {
+      "id": "2",
+      "bookId": "2",
+      "memberId": "2",
+      "dateEmprunt": "2026-09-14",
+      "dateRetourPrevue": "2026-09-28",
+      "dateRetour": "2026-09-28"
+    },
+    {
+      "id": "3",
+      "bookId": "3",
+      "memberId": "3",
+      "dateEmprunt": "2026-09-21",
+      "dateRetourPrevue": "2026-10-05",
+      "dateRetour": "2026-10-02"
+    },
+    {
+      "id": "4",
+      "bookId": "4",
+      "memberId": "4",
+      "dateEmprunt": "2026-10-05",
+      "dateRetourPrevue": "2026-10-19",
+      "dateRetour": "2026-10-16"
+    },
+    {
+      "id": "5",
+      "bookId": "5",
+      "memberId": "5",
+      "dateEmprunt": "2026-10-12",
+      "dateRetourPrevue": "2026-10-26",
+      "dateRetour": "2026-10-30"
+    },
+    {
+      "id": "6",
+      "bookId": "6",
+      "memberId": "6",
+      "dateEmprunt": "2026-10-19",
+      "dateRetourPrevue": "2026-11-02",
+      "dateRetour": "2026-10-29"
+    },
+    {
+      "id": "7",
+      "bookId": "7",
+      "memberId": "7",
+      "dateEmprunt": "2026-10-26",
+      "dateRetourPrevue": "2026-11-09",
+      "dateRetour": "2026-11-06"
+    },
+    {
+      "id": "8",
+      "bookId": "2",
+      "memberId": "8",
+      "dateEmprunt": "2026-11-02",
+      "dateRetourPrevue": "2026-11-16",
+      "dateRetour": "2026-11-30"
+    },
+    {
+      "id": "9",
+      "bookId": "5",
+      "memberId": "9",
+      "dateEmprunt": "2026-11-09",
+      "dateRetourPrevue": "2026-11-23",
+      "dateRetour": "2026-11-30"
+    },
+    {
+      "id": "10",
+      "bookId": "10",
+      "memberId": "10",
+      "dateEmprunt": "2026-11-20",
+      "dateRetourPrevue": "2026-12-04",
+      "dateRetour": "2026-11-30"
+    },
+    {
+      "id": "11",
+      "bookId": "11",
+      "memberId": "1",
+      "dateEmprunt": "2026-11-25",
+      "dateRetourPrevue": "2026-12-09",
+      "dateRetour": "2026-11-30"
+    },
+    {
+      "bookId": "1",
+      "memberId": "4",
+      "dateEmprunt": "2026-11-03",
+      "dateRetourPrevue": "2026-11-17",
+      "dateRetour": "2026-11-30",
+      "id": "Ikgd3jm9ilY"
+    },
+    {
+      "bookId": "1",
+      "memberId": "1",
+      "dateEmprunt": "2026-11-02",
+      "dateRetourPrevue": "2026-11-16",
+      "dateRetour": null,
+      "id": "c4zOU7A-MKA"
+    },
+    {
+      "bookId": "6",
+      "memberId": "4",
+      "dateEmprunt": "2026-11-05",
+      "dateRetourPrevue": "2026-11-19",
+      "dateRetour": null,
+      "id": "E9FmNhzaDv8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

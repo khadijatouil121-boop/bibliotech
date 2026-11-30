@@ -1,0 +1,5 @@
+/* Styles globaux : Bootstrap fait l'essentiel, on ajoute juste quelques détails */
+body {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}

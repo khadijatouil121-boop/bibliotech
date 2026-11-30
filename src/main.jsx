@@ -1,0 +1,21 @@
+// Point d'entrée de l'application.
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { Provider } from 'react-redux';
+import { BrowserRouter } from 'react-router-dom';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import './index.css';
+import App from './App.jsx';
+import { store } from './app/store';
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    {/* Provider : donne accès au store Redux à tous les composants */}
+    <Provider store={store}>
+      {/* BrowserRouter : active la navigation entre les pages */}
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    </Provider>
+  </StrictMode>
+);
